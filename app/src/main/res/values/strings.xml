@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name" translatable="false">FirstApp</string>
+    <string name="user_hello" translatable="false"> Olá Usuário </string>
+</resources>
